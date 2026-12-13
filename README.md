@@ -6,7 +6,7 @@ Demostración comercial de una plataforma que reúne campañas, creatividades, a
 
 **[Abrir demo interactiva](https://dyzav-growth-control-center.vercel.app/app)** · **[Video en español (Google Drive)](https://drive.google.com/file/d/1yGTq3P1oy7NMmbp10_i9dtbdS7ltRmAQ/view?usp=drivesdk)**
 
-> **Importante:** se trata de una demostración aislada con datos ficticios. Las campañas, llamadas, mensajes y citas son simulaciones; no se están ejecutando integraciones ni acciones reales con cuentas publicitarias. El acceso al video mediante enlace debe habilitarse en Drive antes de compartirlo.
+> **Importante:** se trata de una demostración aislada con datos ficticios. Las campañas, llamadas, mensajes y citas son simulaciones; no se están ejecutando integraciones ni acciones reales con cuentas publicitarias. El material de Drive está compartido como **lector** mediante enlace; no se concede acceso de edición.
 
 ## Cómo probarla
 
@@ -20,7 +20,7 @@ Demostración comercial de una plataforma que reúne campañas, creatividades, a
 
 ## Material visual
 
-El video y las capturas de esta demostración se encuentran en la **[carpeta de presentación DYZAV de hbriceo28@gmail.com (Google Drive)](https://drive.google.com/drive/folders/1a9-pIAXuHhd05VHWt4yCn4v9KPufjtx9)**. La carpeta debe habilitarse como **cualquier persona con el enlace → lector** antes de compartirse externamente.
+El video y las capturas de esta demostración se encuentran en la **[carpeta de presentación DYZAV de hbriceo28@gmail.com (Google Drive)](https://drive.google.com/drive/folders/1a9-pIAXuHhd05VHWt4yCn4v9KPufjtx9)**. La carpeta está configurada para **cualquier persona con el enlace → lector**, sin permisos de edición.
 
 - [Video demostrativo en español (92,6 segundos)](https://drive.google.com/file/d/1yGTq3P1oy7NMmbp10_i9dtbdS7ltRmAQ/view?usp=drivesdk)
 - [Estudio de creatividades](https://drive.google.com/file/d/1z94l4Bjld92eNy8rs6A1STtSYDJ3AtnC/view?usp=drivesdk)
@@ -36,6 +36,19 @@ Hemos definido **12 flujos propuestos de automatización**, con sus disparadores
 **[Ver detalle de los 12 workflows de n8n y todas las plataformas previstas](docs/FLUJOS-N8N-E-INTEGRACIONES.md)**
 
 El agente de voz en tiempo real funcionaría en el proveedor de telefonía/IA elegido; **n8n coordinaría** su activación, contexto y callbacks, no transmitiría el audio en vivo.
+
+## Cómo se utilizarían ChatGPT y Claude
+
+**Los dos pueden participar en el sistema, sin necesidad de utilizarlos en todas las tareas.**
+
+- **OpenAI API (modelos GPT):** propuestas de copy, asistentes conversacionales, calificación y resúmenes; **GPT Image** es la opción recomendada para **generar artes publicitarios**.
+- **Anthropic API (Claude):** revisión de textos comerciales, análisis de conversaciones, clasificación, resúmenes y control de calidad. Podría actuar como una segunda revisión cuando el proceso lo justifique.
+- **n8n:** seleccionaría el modelo según la función, enviaría el contexto necesario, validaría la salida y ejecutaría solo las acciones autorizadas de WhatsApp, telefonía, agenda, CRM o anuncios.
+- **Aprobación humana:** obligatoria para anuncios y presupuesto; los modelos no publican campañas autónomamente.
+
+**ChatGPT y Claude como aplicaciones no son lo mismo que OpenAI y Anthropic como APIs.** Suscripciones personales y consumo de API son partidas independientes. Ninguna de estas conexiones está activa en la demo actual.
+
+**[Ver el documento específico: cómo usaríamos ChatGPT, Claude y n8n](docs/COMO-USARIAMOS-CHATGPT-Y-CLAUDE.md)**
 
 ## Qué resolvería la implementación real
 
@@ -98,7 +111,7 @@ flowchart TB
 
 **Las flechas representan integraciones propuestas, no conexiones actualmente activas.** La arquitectura y los proveedores definitivos se ajustarían al entorno, permisos y objetivos del cliente.
 
-[Arquitectura técnica ampliada](docs/ARQUITECTURA.md) · [Flujos de n8n e integraciones](docs/FLUJOS-N8N-E-INTEGRACIONES.md) · [Alcance y seguridad](docs/ALCANCE-Y-SEGURIDAD.md)
+[Arquitectura técnica ampliada](docs/ARQUITECTURA.md) · [OpenAI y Claude: funciones](docs/COMO-USARIAMOS-CHATGPT-Y-CLAUDE.md) · [Flujos de n8n e integraciones](docs/FLUJOS-N8N-E-INTEGRACIONES.md) · [Alcance y seguridad](docs/ALCANCE-Y-SEGURIDAD.md)
 
 ## Qué se puede evaluar hoy
 
