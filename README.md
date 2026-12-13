@@ -41,6 +41,8 @@ La demo actual **no llama a esas APIs**; usa plantillas/importación de archivos
 
 ## Arquitectura propuesta
 
+![Diagrama visual de la arquitectura propuesta](assets/architecture-overview.svg)
+
 ```mermaid
 flowchart TB
     subgraph Ads["Canales publicitarios"]
