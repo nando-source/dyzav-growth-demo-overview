@@ -27,6 +27,16 @@ El video y las capturas de esta demostración se encuentran en la **[carpeta de 
 - [Recorrido guiado de prospecto a cita](https://drive.google.com/file/d/1hxxrw2UyCFkqqHK6oCu9ZjV9vDi8KK1Q/view?usp=drivesdk)
 - [Simulación de llamada Sofía–Camila](https://drive.google.com/file/d/1yPWdEtCA03q8w1n_SWWITvSWwbwcgO8q/view?usp=drivesdk)
 
+## Cómo se automatizaría con n8n
+
+**n8n sería el motor de orquestación** entre el panel DYZAV, las APIs publicitarias, la generación de artes mediante **OpenAI GPT Image (recomendada)** o Gemini, los canales de comunicación, el agente de llamadas, el calendario y el CRM. **No significa que n8n esté conectado hoy:** la demo funciona de forma aislada.
+
+Hemos definido **12 flujos propuestos de automatización**, con sus disparadores, controles, entradas y resultados: creación de campañas, generación y aprobación de creatividades, publicación autorizada, captación y deduplicación, WhatsApp, SMS opcional, llamadas IA, agenda, sincronización CRM, métricas, alertas y gestión de consentimiento.
+
+**[Ver detalle de los 12 workflows de n8n y todas las plataformas previstas](docs/FLUJOS-N8N-E-INTEGRACIONES.md)**
+
+El agente de voz en tiempo real funcionaría en el proveedor de telefonía/IA elegido; **n8n coordinaría** su activación, contexto y callbacks, no transmitiría el audio en vivo.
+
 ## Qué resolvería la implementación real
 
 | Etapa | Objetivo |
@@ -88,7 +98,7 @@ flowchart TB
 
 **Las flechas representan integraciones propuestas, no conexiones actualmente activas.** La arquitectura y los proveedores definitivos se ajustarían al entorno, permisos y objetivos del cliente.
 
-[Arquitectura técnica ampliada](docs/ARQUITECTURA.md) · [Alcance y seguridad](docs/ALCANCE-Y-SEGURIDAD.md)
+[Arquitectura técnica ampliada](docs/ARQUITECTURA.md) · [Flujos de n8n e integraciones](docs/FLUJOS-N8N-E-INTEGRACIONES.md) · [Alcance y seguridad](docs/ALCANCE-Y-SEGURIDAD.md)
 
 ## Qué se puede evaluar hoy
 
