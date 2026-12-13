@@ -4,7 +4,7 @@
 
 Demostración comercial de una plataforma que reúne campañas, creatividades, atención automatizada, agentes de IA, calificación de prospectos, citas y seguimiento.
 
-**[Abrir demo interactiva](https://dyzav-growth-control-center.vercel.app/app)** · **[Video en español (Google Drive)](https://drive.google.com/file/d/1IBw_FGzkc_dkU_hjU0vlRYT8Lom8f07I/view?usp=drivesdk)**
+**[Abrir demo interactiva](https://dyzav-growth-control-center.vercel.app/app)** · **[Video en español (Google Drive)](https://drive.google.com/file/d/1yGTq3P1oy7NMmbp10_i9dtbdS7ltRmAQ/view?usp=drivesdk)**
 
 > **Importante:** se trata de una demostración aislada con datos ficticios. Las campañas, llamadas, mensajes y citas son simulaciones; no se están ejecutando integraciones ni acciones reales con cuentas publicitarias. El acceso al video mediante enlace debe habilitarse en Drive antes de compartirlo.
 
@@ -20,12 +20,12 @@ Demostración comercial de una plataforma que reúne campañas, creatividades, a
 
 ## Material visual
 
-El video y las capturas de esta demostración se encuentran en la **[carpeta de presentación DYZAV (Google Drive)](https://drive.google.com/drive/folders/1TK5fvQBHZ4jdFBphYNEUFhcocqi0oJKk)**. La carpeta debe habilitarse como **cualquier persona con el enlace → lector** antes de compartirse externamente.
+El video y las capturas de esta demostración se encuentran en la **[carpeta de presentación DYZAV de hbriceo28@gmail.com (Google Drive)](https://drive.google.com/drive/folders/1a9-pIAXuHhd05VHWt4yCn4v9KPufjtx9)**. La carpeta debe habilitarse como **cualquier persona con el enlace → lector** antes de compartirse externamente.
 
-- [Video demostrativo en español (92,6 segundos)](https://drive.google.com/file/d/1IBw_FGzkc_dkU_hjU0vlRYT8Lom8f07I/view?usp=drivesdk)
-- [Estudio de creatividades](https://drive.google.com/file/d/1f5aPuNX6nctbPKRHtdlzNLQ35sUnlvrh/view?usp=drivesdk)
-- [Recorrido guiado de prospecto a cita](https://drive.google.com/file/d/1My6e80iCWP-EOxzfv4AZFrq_oOY64vPP/view?usp=drivesdk)
-- [Simulación de llamada Sofía–Camila](https://drive.google.com/file/d/1O3UKXj_NTAlyxR0CC8Xu8dhkKEWFKKcK/view?usp=drivesdk)
+- [Video demostrativo en español (92,6 segundos)](https://drive.google.com/file/d/1yGTq3P1oy7NMmbp10_i9dtbdS7ltRmAQ/view?usp=drivesdk)
+- [Estudio de creatividades](https://drive.google.com/file/d/1z94l4Bjld92eNy8rs6A1STtSYDJ3AtnC/view?usp=drivesdk)
+- [Recorrido guiado de prospecto a cita](https://drive.google.com/file/d/1hxxrw2UyCFkqqHK6oCu9ZjV9vDi8KK1Q/view?usp=drivesdk)
+- [Simulación de llamada Sofía–Camila](https://drive.google.com/file/d/1yPWdEtCA03q8w1n_SWWITvSWwbwcgO8q/view?usp=drivesdk)
 
 ## Qué resolvería la implementación real
 
