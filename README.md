@@ -1,0 +1,94 @@
+# DYZAV Growth Control Center
+
+**De la publicidad a la conversión. Todo conectado.**
+
+Demostración comercial de una plataforma que reúne campañas, creatividades, atención automatizada, agentes de IA, calificación de prospectos, citas y seguimiento.
+
+**[Abrir demo interactiva](https://dyzav-growth-control-center.vercel.app/app)** · **[Video en español (Google Drive)](https://drive.google.com/file/d/1IBw_FGzkc_dkU_hjU0vlRYT8Lom8f07I/view?usp=drivesdk)**
+
+> **Importante:** se trata de una demostración aislada con datos ficticios. Las campañas, llamadas, mensajes y citas son simulaciones; no se están ejecutando integraciones ni acciones reales con cuentas publicitarias. El acceso al video mediante enlace debe habilitarse en Drive antes de compartirlo.
+
+## Cómo probarla
+
+1. Abre la **[aplicación](https://dyzav-growth-control-center.vercel.app/app)**.
+2. Entra en **Modo Demo → Creatividades**: prepara propuestas, importa un PNG opcionalmente, aprueba un arte y simula la publicación.
+3. En **Presentación**, sigue el escenario **WhatsApp → llamada IA → cita**.
+4. Activa la reproducción de la conversación simulada entre **Sofía** (agente IA) y **Camila Ruiz** (prospecto ficticio).
+5. En **Prospectos**, revisa el historial, la cita y la próxima acción. Puedes reiniciar para repetir el recorrido.
+
+[Guía de prueba paso a paso](docs/GUIA-DE-PRUEBA.md)
+
+## Qué resolvería la implementación real
+
+| Etapa | Objetivo |
+|---|---|
+| Publicidad | Centralizar Meta Ads, Google Ads y TikTok Ads según las cuentas autorizadas. |
+| Artes publicitarios | Generar propuestas de imágenes y copy con IA, revisar y aprobar antes de publicar. |
+| Captación | Recibir prospectos, identificar campaña/origen, evitar duplicados y registrar consentimiento. |
+| Atención | Responder por WhatsApp, derivar a una llamada IA o a un humano según reglas acordadas. |
+| Conversión | Calificar interesados, consultar disponibilidad y agendar citas. |
+| Seguimiento | Actualizar CRM, registrar eventos y presentar resultados comerciales. |
+
+### Generación de artes mediante IA
+
+**Recomendamos la API de imágenes de OpenAI (modelos GPT Image)** como primera opción para producir propuestas visuales a partir de objetivos, público, marca y formatos publicitarios. También podría utilizarse **Gemini** u otro proveedor de generación de imágenes mediante una capa de integración intercambiable.
+
+**Flujo propuesto:** brief comercial → generación de 2–3 artes + copies → revisión humana → aprobación → preparación/publicación en la plataforma autorizada.
+
+La demo actual **no llama a esas APIs**; usa plantillas/importación de archivos. La integración real requiere credenciales y presupuesto de uso de la API, sujeto al proveedor, al volumen de imágenes y a la configuración aprobada. Ningún anuncio se publicaría sin aprobación.
+
+[Detalle de generación de creatividades y proveedores](docs/GENERACION-DE-ARTES-IA.md)
+
+## Arquitectura propuesta
+
+```mermaid
+flowchart TB
+    subgraph Ads["Canales publicitarios"]
+      Meta["Meta Ads · Facebook · Instagram"]
+      Google["Google Ads"]
+      TikTok["TikTok Ads"]
+    end
+    subgraph Studio["Creatividades y control"]
+      Brief["Brief: oferta, audiencia, marca, formatos"]
+      Img["Generación de imagen por API"]
+      Approve{"Aprobación humana"}
+      Pub["Publicación autorizada"]
+      Brief --> Img --> Approve -->|Aprobada| Pub
+    end
+    GPT["OpenAI GPT Image · recomendado"] -.-> Img
+    Gemini["Gemini / otras APIs · alternativas"] -.-> Img
+    Pub --> Meta
+    Pub --> Google
+    Pub --> TikTok
+    Meta --> Capture["Captación por formularios, anuncios o WhatsApp"]
+    Google --> Capture
+    TikTok --> Capture
+    Capture --> Router["Growth Control Center: origen, deduplicación y consentimiento"]
+    Router --> WA["Agente IA · WhatsApp"]
+    Router --> Voice["Agente IA · llamadas"]
+    Router --> Human["Escalamiento humano"]
+    WA --> Qual["Calificación de prospecto"]
+    Voice --> Qual
+    Qual --> Book["Disponibilidad y citas"]
+    Qual --> CRM["CRM e historial"]
+    Book --> CRM
+    CRM --> Dash["Dashboard y seguimiento"]
+```
+
+**Las flechas representan integraciones propuestas, no conexiones actualmente activas.** La arquitectura y los proveedores definitivos se ajustarían al entorno, permisos y objetivos del cliente.
+
+[Arquitectura técnica ampliada](docs/ARQUITECTURA.md) · [Alcance y seguridad](docs/ALCANCE-Y-SEGURIDAD.md)
+
+## Qué se puede evaluar hoy
+
+- Recorridos: **WhatsApp → cita**, **llamada IA → cita**, y **WhatsApp → llamada IA → cita**.
+- Creación/importación y aprobación de creatividades, publicación simulada y CRM de demostración.
+- Conversación telefónica **simulada** de Sofía y Camila con audio y transcripción.
+- Detección de duplicados, horarios ocupados, reinicio y registro de decisiones.
+- Sin enviar mensajes, ejecutar llamadas, publicar anuncios ni reservar citas externas.
+
+## Próximos pasos de un proyecto contratado
+
+Definir cuentas y permisos, seleccionar CRM y calendario, acordar fuentes de datos, reglas comerciales y consentimiento; elegir proveedor de imágenes (GPT Image recomendado); construir integraciones reales; validar en entorno seguro; desplegar por fases con métricas y supervisión humana.
+
+**DYZAV — Ingeniería de sistemas digitales.** Documentación de concepto y demostración, no repositorio del código fuente de producción.
