@@ -2,7 +2,7 @@
 
 ## Visión general
 
-La solución centraliza el recorrido desde la captación publicitaria hasta la cita y el seguimiento. Este diseño es **conceptual y modular**: las integraciones y proveedores se seleccionarán tras conocer las cuentas, políticas, operaciones y volumen del cliente.
+La solución centraliza el recorrido desde la captación publicitaria hasta la cita y el seguimiento. **n8n es el motor de orquestación propuesto**: recibe eventos, llama a las APIs pertinentes, aplica reglas, deduplica, coordina agentes, actualiza CRM/calendario y gestiona alertas. La interfaz DYZAV está separada de los workflows y de la persistencia. Este diseño es **conceptual y modular**: las integraciones y proveedores se seleccionarán tras conocer las cuentas, políticas, operaciones y volumen del cliente.
 
 ```mermaid
 flowchart LR
@@ -17,8 +17,8 @@ flowchart LR
   end
   R -->|Aprobado| PPC
   PPC --> IN["Leads · Formularios / API / WhatsApp"]
-  IN --> ROUTE["Normalización · origen · deduplicación · consentimiento"]
-  ROUTE --> A["Reglas y automatización"]
+  IN --> ROUTE["n8n · Webhooks, origen, deduplicación y consentimiento"]
+  ROUTE --> A["n8n · Reglas, agentes, citas, CRM y alertas"]
   A --> WA["WhatsApp Business"]
   A --> VOICE["Agente IA de voz"]
   A --> HUM["Intervención humana"]
@@ -34,6 +34,9 @@ flowchart LR
 
 | Componente | Responsabilidad | Implementación real |
 |---|---|---|
+| Orquestador n8n | Webhooks, APIs, tareas, reglas, reintentos, eventos y aprobaciones | 12 workflows propuestos y separados por función |
+| Panel web DYZAV / Vercel | Interfaz para campañas, aprobación, CRM y seguimiento | UI separada del motor de automatización |
+| Supabase / PostgreSQL (opción) | Persistencia y trazabilidad de estados | Modelo de datos, permisos y auditoría por diseñar |
 | Orígenes publicitarios | Captación y trazabilidad de campañas | APIs oficiales y permisos de cuentas publicitarias |
 | Estudio creativo | Brief, variaciones, copy y revisión | API de imágenes OpenAI GPT Image recomendada; Gemini u otro proveedor como alternativa |
 | Aprobación | Autorizar o rechazar un anuncio | Roles, estados auditables, aprobación antes de publicar |
@@ -42,6 +45,8 @@ flowchart LR
 | Agente de voz | Realizar llamadas y transcribir | Proveedor de telefonía/voz a acordar; permisos, consentimiento y normativa |
 | Agenda | Verificar y reservar | API del calendario elegido, control de zonas horarias y duplicados |
 | CRM y analítica | Historial y resultados | API del CRM existente o plataforma seleccionada |
+
+**[Detalle de los 12 workflows propuestos de n8n, disparadores y plataformas](FLUJOS-N8N-E-INTEGRACIONES.md)**
 
 ## Flujo de creatividades por API (recomendación)
 
