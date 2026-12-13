@@ -16,6 +16,8 @@
 <path d="M220 339V385H670V455" class="line"/><path d="M545 339V385" stroke="#66D5BB" stroke-width="2.5"/><path d="M870 339V385" stroke="#66D5BB" stroke-width="2.5"/>
 <path d="M1310 339V351" class="dash"/><path d="M1310 426V438" class="line"/>
 <path d="M1090 476H996" class="dash"/>
+<g><rect x="1090" y="527" width="440" height="65" rx="14" fill="#13262D" stroke="#A799DF" stroke-width="2"/><text x="1112" y="554" class="main" font-size="20">Claude API · análisis y calidad</text><text x="1112" y="578" class="small">Revisión de copy y conversaciones</text></g>
+<path d="M1090 558H996" class="dash"/>
 <g><rect x="210" y="455" width="785" height="134" rx="23" fill="#1A3C3B" stroke="#68E3BE" stroke-width="3"/><text x="249" y="497" fill="#83F0C7" font-size="16" font-family="Arial" font-weight="700">PLATAFORMA WEB + MOTOR DE AUTOMATIZACIÓN</text><text x="249" y="541" class="main" font-size="32">DYZAV Growth Control Center</text><text x="249" y="568" class="small">n8n: webhooks · reglas · APIs · deduplicación · trazabilidad</text></g>
 <path d="M600 589V644" class="line"/><text x="70" y="647" class="over">03 / ATENCIÓN Y CALIFICACIÓN</text>
 <g><rect x="70" y="668" width="460" height="90" rx="17" fill="#13262D" stroke="#57B889" stroke-width="2"/><text x="92" y="704" class="main" font-size="23">WhatsApp Business</text><text x="92" y="731" class="small">Asistente IA · seguimiento</text></g>
