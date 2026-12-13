@@ -7,8 +7,10 @@
 - **DYZAV Growth Control Center (frontend web / Vercel):** el usuario configura campañas y creatividades, revisa propuestas, aprueba acciones, consulta prospectos, conversaciones, citas y resultados.
 - **n8n (motor de automatización):** recibe webhooks, aplica reglas de negocio y permisos, coordina APIs, reintentos, aprobaciones, tareas asíncronas, eventos y alertas.
 - **Supabase / PostgreSQL (opción de datos):** almacena campañas, creatividades, prospectos, consentimiento, estados, eventos y auditoría; los archivos se guardarían en almacenamiento adecuado. El sistema de registro final depende de las necesidades del cliente.
-- **APIs de terceros:** plataformas de anuncios, OpenAI GPT Image (recomendada para artes), Gemini (alternativa), WhatsApp Business Platform, servicios de llamadas/SMS, CRM y calendarios.
+- **APIs de terceros:** plataformas de anuncios, **OpenAI API (modelos GPT para contenido, atención y análisis; GPT Image recomendado para artes)**, **Anthropic Claude API (revisión, análisis, resumen y calidad)**, Gemini (alternativa para imágenes), WhatsApp Business Platform, servicios de llamadas/SMS, CRM y calendarios. **No se necesitan ambos modelos para cada operación.**
 - **Agentes de voz:** la conversación de audio en tiempo real se ejecutaría en el proveedor de voz elegido; **n8n coordinaría** inicio programado, datos de contexto, callbacks, resultados y actualizaciones, no el transporte de audio en tiempo real.
+
+**[Cómo se combinarían ChatGPT (OpenAI), Claude (Anthropic) y n8n](COMO-USARIAMOS-CHATGPT-Y-CLAUDE.md)**
 
 ## Vista general — integración y orquestación
 
