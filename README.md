@@ -129,6 +129,14 @@ Como posible **segunda fase**, se podría añadir un módulo que permita **inves
 
 Este módulo **no forma parte de la demo ni del alcance base**, no está conectado a servicios de datos o email reales y solo se consideraría con autorización del cliente, fuentes lícitas, controles de envío y presupuesto acordado.
 
+## Opción sujeta a evaluación: WhatsApp Business Tools MCP + atención IA
+
+Se contempla como **modalidad opcional de la integración WhatsApp (WF-05)** el uso del conector oficial **Meta WhatsApp Business Tools MCP** para ayudar con la **configuración y administración** de WhatsApp Business Platform. La atención a clientes requeriría además Cloud API/webhooks, reglas, n8n o backend, calendario/CRM y, si se aprueba, IA (GPT, Claude u otra alternativa).
+
+**No se ha contratado, configurado ni activado esta opción.** No sustituye por sí misma la atención automatizada ni garantiza mensajes gratuitos. Antes de decidir se compararán: **Cloud API directa, MCP como ayuda de configuración, BSP intermediarios, Meta Business Agent cuando sea elegible, y reglas/atención humana**. Se evaluarán tarifas por país/categoría y volumen, uso de modelos, VPS/mantenimiento, límites y términos de Meta.
+
+**[Ver evaluación técnica, escenarios de costo y lista GO/NO-GO](docs/OPCION-WHATSAPP-BUSINESS-MCP.md)**
+
 ## Próximos pasos de un proyecto contratado
 
 Definir cuentas y permisos, seleccionar CRM y calendario, acordar fuentes de datos, reglas comerciales y consentimiento; elegir proveedor de imágenes (GPT Image recomendado); construir integraciones reales; validar en entorno seguro; desplegar por fases con métricas y supervisión humana.
