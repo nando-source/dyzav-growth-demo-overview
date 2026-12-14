@@ -12,6 +12,15 @@
 
 **[Cómo se combinarían ChatGPT (OpenAI), Claude (Anthropic) y n8n](COMO-USARIAMOS-CHATGPT-Y-CLAUDE.md)**
 
+### Alternativa opcional para WF-05: Meta WhatsApp Business Tools MCP
+
+Antes de implementar la atención por WhatsApp se evaluará el **conector oficial de Meta (MCP)** como ayuda para dar de alta y administrar una cuenta WhatsApp Business Platform. **Es una herramienta de configuración, no el backend ni el agente conversacional en tiempo real.** Para operar realmente se requerirían Cloud API/webhooks, n8n o backend, CRM/calendario y un modelo de IA **solo si se justifica**.
+
+Esta modalidad **no modifica la cantidad de workflows base**, no está instalada ni conectada y queda **pendiente de análisis de costos, elegibilidad, políticas de Meta y aprobación**. Comparar Cloud API directa, opción MCP, BSP, Meta Business Agent si está disponible y atención basada en reglas/humanos. Presupuestar WhatsApp, tokens, hosting/VPS, soporte, implementación y controles de privacidad.
+
+**[Documento de evaluación de WhatsApp Business Tools MCP, precios y aprobación](OPCION-WHATSAPP-BUSINESS-MCP.md)**
+
+
 ## Vista general — integración y orquestación
 
 ```mermaid
@@ -100,7 +109,7 @@ WF-01 brief → WF-02 GPT Image (o Gemini) → **revisión y aprobación humana*
 | **TikTok Ads** | Campañas y captación según APIs y permisos | Simulado |
 | **OpenAI API · GPT Image** | Generación de artes publicitarios — **recomendación principal** | Propuesta: no se consume API en demo |
 | **Gemini / otros modelos de imágenes** | Proveedor alternativo configurable | Propuesta: no se consume API en demo |
-| **WhatsApp Business Platform** | Mensajería, plantillas, recepción y seguimiento | Simulado |
+| **WhatsApp Business Platform** | Mensajería, plantillas, recepción y seguimiento; MCP de Meta como herramienta de configuración opcional y pendiente de costos | Simulado, MCP no conectado |
 | **Twilio / proveedor SMS y telefonía** | SMS, llamadas y eventos | Opcional; no seleccionado ni conectado |
 | **ElevenLabs / otro agente de voz** | Conversación de voz y resumen | Opción por evaluar; la voz de Sofía en demo es sintética/pregrabada |
 | **HubSpot / CRM existente** | Contactos, oportunidades, actividad e historial | Propuesto; CRM de demo simulado |
