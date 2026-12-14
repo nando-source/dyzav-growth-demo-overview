@@ -121,6 +121,14 @@ flowchart TB
 - Detección de duplicados, horarios ocupados, reinicio y registro de decisiones.
 - Sin enviar mensajes, ejecutar llamadas, publicar anuncios ni reservar citas externas.
 
+## Ampliación opcional: prospección B2B asistida por IA
+
+Como posible **segunda fase**, se podría añadir un módulo que permita **investigar negocios mediante fuentes autorizadas, redactar correos personalizados con GPT o Claude, revisar y aprobar contactos y mensajes, gestionar respuestas y llevar a los interesados al CRM y calendario**. Sería una nueva forma de conseguir oportunidades, complementaria a la captación mediante anuncios.
+
+**[Consultar propuesta del módulo opcional de prospección B2B y 4 workflows adicionales](docs/MODULO-OPCIONAL-PROSPECCION-B2B.md)**
+
+Este módulo **no forma parte de la demo ni del alcance base**, no está conectado a servicios de datos o email reales y solo se consideraría con autorización del cliente, fuentes lícitas, controles de envío y presupuesto acordado.
+
 ## Próximos pasos de un proyecto contratado
 
 Definir cuentas y permisos, seleccionar CRM y calendario, acordar fuentes de datos, reglas comerciales y consentimiento; elegir proveedor de imágenes (GPT Image recomendado); construir integraciones reales; validar en entorno seguro; desplegar por fases con métricas y supervisión humana.
